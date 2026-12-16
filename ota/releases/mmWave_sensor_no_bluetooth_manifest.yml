@@ -1,16 +1,16 @@
 {
   "name": "mmWave Sensor no Bluetooth",
-  "version": "2026.11.3",
+  "version": "2026.12.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "md5": "4d68fbdbc5c75ddc7484ffa32eb65694",
-        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.11.3-48763303203-1/mmWave_sensor_no_bluetooth.ota.bin",
-        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.11.3-48763303203-1",
-        "summary": "Firmware 2026.11.3; ESPHome 2026.11.3"
+        "md5": "be3fda560129d2ded088b9033a026f69",
+        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.0-49867635837-1/mmWave_sensor_no_bluetooth.ota.bin",
+        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.0-49867635837-1",
+        "summary": "Firmware 2026.12.0; ESPHome 2026.12.0"
       }
     }
   ]

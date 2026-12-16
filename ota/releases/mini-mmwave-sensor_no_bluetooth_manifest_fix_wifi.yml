@@ -1,16 +1,16 @@
 {
   "name": "mini mmWave Sensor",
-  "version": "2026.11.3",
+  "version": "2026.12.0",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-C3",
       "ota": {
-        "md5": "a5c533758c869cf8540aaf6de12c04d0",
-        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.11.3-48763303203-1/mini_mmWave_sensor_no_bluetooth_fix_wifi.ota.bin",
-        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.11.3-48763303203-1",
-        "summary": "Firmware 2026.11.3; ESPHome 2026.11.3"
+        "md5": "6b7ae1d6a38071ff08d6357c2ab09c86",
+        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.0-49867635837-1/mini_mmWave_sensor_no_bluetooth_fix_wifi.ota.bin",
+        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.0-49867635837-1",
+        "summary": "Firmware 2026.12.0; ESPHome 2026.12.0"
       }
     }
   ]
