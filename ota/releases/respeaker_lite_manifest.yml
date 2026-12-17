@@ -1,16 +1,16 @@
 {
   "name": "ReSpeaker Satellite",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "md5": "d72fdede66089f6a9db03aca78c5c883",
-        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.0-49867635837-1/respeaker-satellite.ota.bin",
-        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.0-49867635837-1",
-        "summary": "Firmware 2026.12.0; ESPHome 2026.12.0"
+        "md5": "ffc920844b0193e713ea718f567131ef",
+        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.1-49940395929-1/respeaker-satellite.ota.bin",
+        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.1-49940395929-1",
+        "summary": "Firmware 2026.12.1; ESPHome 2026.12.1"
       }
     }
   ]

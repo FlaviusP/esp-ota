@@ -1,16 +1,16 @@
 {
   "name": "Ultimate ESPHome Sensor",
-  "version": "2026.12.0",
+  "version": "2026.12.1",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "md5": "cc8d2ee28694a09ff3b8da5dbfab72d2",
-        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.0-49867635837-1/ultimate-esphome-sensor.ota.bin",
-        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.0-49867635837-1",
-        "summary": "Firmware 2026.12.0; ESPHome 2026.12.0"
+        "md5": "79f8d0fdb922a735c32ebb6bcaca1fdd",
+        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.1-49940395929-1/ultimate-esphome-sensor.ota.bin",
+        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.1-49940395929-1",
+        "summary": "Firmware 2026.12.1; ESPHome 2026.12.1"
       }
     }
   ]
