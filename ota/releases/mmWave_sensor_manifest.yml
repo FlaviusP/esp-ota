@@ -1,16 +1,16 @@
 {
   "name": "mmWave Sensor",
-  "version": "2026.12.1",
+  "version": "2026.12.2",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32",
       "ota": {
-        "md5": "645514122bc5b131f1258268350c03e8",
-        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.1-49940395929-1/mmWave_sensor.ota.bin",
-        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.1-49940395929-1",
-        "summary": "Firmware 2026.12.1; ESPHome 2026.12.1"
+        "md5": "56997ffaa04245f8340e2a801a079b05",
+        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.2-50713648166-1/mmWave_sensor.ota.bin",
+        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.2-50713648166-1",
+        "summary": "Firmware 2026.12.2; ESPHome 2026.12.2"
       }
     }
   ]
