@@ -1,16 +1,16 @@
 {
   "name": "Voice PE SoundSense",
-  "version": "2026.12.2",
+  "version": "2026.12.3",
   "home_assistant_domain": "esphome",
   "new_install_prompt_erase": false,
   "builds": [
     {
       "chipFamily": "ESP32-S3",
       "ota": {
-        "md5": "af85bb24ac750cd0e956dab0cf9a8d64",
-        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.2-50713648166-1/voice-pe-sound-sense.ota.bin",
-        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.2-50713648166-1",
-        "summary": "Firmware 2026.12.2; ESPHome 2026.12.2"
+        "md5": "4e3fcd808f8cf9149d4f9e9c0af759cc",
+        "path": "https://github.com/FlaviusP/esp-ota/releases/download/esphome-2026.12.3-52450813332-1/voice-pe-sound-sense.ota.bin",
+        "release_url": "https://github.com/FlaviusP/esp-ota/releases/tag/esphome-2026.12.3-52450813332-1",
+        "summary": "Firmware 2026.12.3; ESPHome 2026.12.3"
       }
     }
   ]
